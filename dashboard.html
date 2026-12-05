@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Dashboard</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+        <h2>StudyMate</h2>
+
+        <p class="student-name" id="studentName">
+            Welcome Student
+        </p>
+
+        <nav>
+
+            <a href="dashboard.html" class="active">Dashboard</a>
+
+            <a href="timetable.html">Study Timetable</a>
+
+            <a href="subjects.html">Study Manager</a>
+
+            <a href="tasks.html">Task Manager</a>
+
+            <a href="exams.html">Exam Planner</a>
+
+            <a href="notes.html">Notes Manager</a>
+
+            <a href="progress.html">Progress Tracker</a>
+
+            <a href="reminders.html">Reminders</a>
+
+            <a href="my-data.html">Study Data</a>
+
+        </nav>
+
+        <button id="logoutBtn">Logout</button>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="dashboard-content">
+        <header class="dashboard-header">
+
+            <div>
+                <span class="section-kicker">STUDY SPACE / 01</span>
+                <h1>My Dashboard</h1>
+                <p id="todayDate"></p>
+            </div>
+
+            <div class="header-note">
+                <span class="header-note-mark" aria-hidden="true">✦</span>
+                <span>MAKE TODAY COUNT</span>
+            </div>
+
+        </header>
+
+
+        <section class="welcome-box">
+
+            <div class="welcome-copy">
+                <span class="hero-eyebrow">YOUR PERSONAL STUDY SPACE</span>
+                <h2 id="welcomeMessage">Good morning, scholar!</h2>
+
+                <p>
+                    A little progress each day adds up. Pick a focus and make this one count.
+                </p>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <span class="hero-orbit hero-orbit-one"></span>
+                <span class="hero-orbit hero-orbit-two"></span>
+                <span class="hero-spark hero-spark-one">✦</span>
+                <span class="hero-spark hero-spark-two">✧</span>
+                <div class="focus-ticket">
+                    <span>THE PLAN</span>
+                    <strong>One focused hour</strong>
+                    <small>can change your whole day.</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Study Overview -->
+
+        <section class="overview">
+
+            <div class="overview-section-heading">
+                <span class="box-kicker">YOUR STUDY SNAPSHOT</span>
+                <h2>Today at a glance</h2>
+            </div>
+
+            <div class="overview-card">
+                <div class="overview-card-heading">
+                    <h3>Study Hours</h3>
+                    <span class="stat-icon stat-icon-purple" aria-hidden="true">◷</span>
+                </div>
+                <h2 id="studyHours">0 hrs</h2>
+                <p>Today's study time</p>
+            </div>
+
+            <div class="overview-card">
+                <div class="overview-card-heading">
+                    <h3>Total Subjects</h3>
+                    <span class="stat-icon stat-icon-teal" aria-hidden="true">▤</span>
+                </div>
+                <h2 id="totalSubjects">0</h2>
+                <p>Active subjects</p>
+            </div>
+
+            <div class="overview-card">
+                <div class="overview-card-heading">
+                    <h3>Completed Tasks</h3>
+                    <span class="stat-icon stat-icon-orange" aria-hidden="true">✓</span>
+                </div>
+                <h2 id="completedTasks">0</h2>
+                <p>Tasks completed</p>
+            </div>
+
+            <div class="overview-card">
+                <div class="overview-card-heading">
+                    <h3>Upcoming Exams</h3>
+                    <span class="stat-icon stat-icon-blue" aria-hidden="true">▣</span>
+                </div>
+                <h2 id="upcomingExams">0</h2>
+                <p>Exams remaining</p>
+            </div>
+
+        </section>
+
+
+        <!-- Daily Goal -->
+
+        <div class="dashboard-lower-grid">
+
+            <section class="dashboard-box goal-box">
+
+                <div class="dashboard-box-heading">
+                    <span class="box-icon" aria-hidden="true">◷</span>
+                    <div>
+                        <span class="box-kicker">BUILD YOUR RHYTHM</span>
+                        <h2>Daily Study Goal</h2>
+                    </div>
+                </div>
+
+                <p class="goal-target">Today's target <strong>6 hours</strong></p>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <div class="goal-progress-copy">
+                    <p id="progressText">0% Completed</p>
+                    <span>Keep showing up</span>
+                </div>
+
+                <a class="box-link" href="progress.html">View your progress <span aria-hidden="true">→</span></a>
+
+            </section>
+
+            <!-- Quick Links -->
+
+            <section class="dashboard-box quick-access-box">
+
+                <div class="quick-access-heading">
+                    <div>
+                        <span class="box-kicker">JUMP BACK IN</span>
+                        <h2>Quick Access</h2>
+                    </div>
+                    <span class="quick-access-spark" aria-hidden="true">✦</span>
+                </div>
+
+                <div class="quick-links">
+
+                    <a href="timetable.html">📅 My Timetable <span aria-hidden="true">↗</span></a>
+
+                    <a href="subjects.html">📚 My Subjects <span aria-hidden="true">↗</span></a>
+
+                    <a href="tasks.html">✓ My Tasks <span aria-hidden="true">↗</span></a>
+
+                    <a href="exams.html">📝 My Exams <span aria-hidden="true">↗</span></a>
+
+                    <a href="notes.html">📒 My Notes <span aria-hidden="true">↗</span></a>
+
+                    <a href="progress.html">📊 My Progress <span aria-hidden="true">↗</span></a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+    </main>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

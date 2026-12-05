@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Notes Manager</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html" class="active">Notes</a>
+                <a href="progress.html">Progress</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+        </aside>
+
+        <main class="notes-content">
+
+            <h1>Notes Manager</h1>
+            <p>Save your study notes subject-wise.</p>
+
+            <div class="notes-box">
+
+                <h2>Add New Note</h2>
+
+                <form id="notesForm">
+
+                    <label>Note Title</label>
+                    <input type="text" id="noteTitle"
+                        placeholder="Enter note title" required>
+
+                    <label>Subject</label>
+                    <select id="noteSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label>Note Content</label>
+                    <textarea id="noteContent"
+                        placeholder="Write your notes here..."
+                        rows="6" required></textarea>
+
+                    <button type="submit">Save Note</button>
+
+                </form>
+
+            </div>
+
+            <div class="notes-box">
+
+                <h2>My Notes</h2>
+
+                <input type="text" id="searchNotes"
+                    placeholder="Search notes by title or subject">
+
+                <div id="notesList"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/notes.js"></script>
+
+</body>
+</html>

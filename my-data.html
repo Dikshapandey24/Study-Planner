@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Study Data</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <main class="stored-data-page">
+        <header class="stored-data-header">
+            <div>
+                <span class="section-kicker">STUDYMATE / DATA</span>
+                <h1 id="storedDataTitle">Study Data</h1>
+                <p id="storedDataDescription">Your account and study records in one place.</p>
+            </div>
+            <a class="stored-back-link" href="dashboard.html">Back to dashboard</a>
+        </header>
+
+        <p class="stored-data-privacy-note">
+            Passwords and password hashes are never displayed here.
+        </p>
+        <p id="storedDataStatus" class="stored-data-status" role="status">Loading stored data...</p>
+        <div id="storedDataSections"></div>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/my-data.js"></script>
+</body>
+</html>

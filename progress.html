@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Progress Tracker</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html">Notes</a>
+                <a href="progress.html" class="active">Progress</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+        </aside>
+
+        <main class="progress-content">
+
+            <h1>Progress Tracker</h1>
+            <p>Track your daily study performance.</p>
+
+            <div class="progress-stats">
+
+                <div class="progress-card">
+                    <h3>Total Study Hours</h3>
+                    <p id="totalHours">0</p>
+                </div>
+
+                <div class="progress-card">
+                    <h3>Study Sessions</h3>
+                    <p id="totalSessions">0</p>
+                </div>
+
+                <div class="progress-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+            </div>
+
+            <div class="progress-box">
+
+                <h2>Add Study Session</h2>
+
+                <form id="progressForm">
+
+                    <label>Subject</label>
+                    <select id="progressSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label>Study Date</label>
+                    <input type="date" id="studyDate" required>
+
+                    <label>Study Hours</label>
+                    <input type="number" id="studyHours"
+                        min="0.25" max="24" step="0.25"
+                        placeholder="Enter study hours" required>
+
+                    <button type="submit">Save Progress</button>
+
+                </form>
+
+            </div>
+
+            <div class="progress-box">
+
+                <h2>Study History</h2>
+                <div id="progressList"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/progress.js"></script>
+
+</body>
+</html>

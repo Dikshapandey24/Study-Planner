@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Task Manager</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html" class="active">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html">Notes</a>
+                <a href="progress.html">Progress</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+        </aside>
+
+        <main class="task-content">
+
+            <h1>Task Manager</h1>
+            <p>Manage your assignments and homework.</p>
+
+            <div class="task-box">
+
+                <h2>Add New Task</h2>
+
+                <form id="taskForm">
+
+                    <label>Task Title</label>
+                    <input type="text" id="taskTitle"
+                        placeholder="Enter task name" required>
+
+                    <label>Subject</label>
+                    <select id="taskSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label>Task Type</label>
+                    <select id="taskType">
+                        <option value="Assignment">Assignment</option>
+                        <option value="Homework">Homework</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label>Due Date</label>
+                    <input type="date" id="dueDate" required>
+
+                    <label>Priority</label>
+                    <select id="taskPriority">
+                        <option value="High">High</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+
+                    <button type="submit">Add Task</button>
+
+                </form>
+
+            </div>
+
+            <div class="task-box">
+                <h2>My Tasks</h2>
+                <div id="taskList"></div>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/tasks.js"></script>
+
+</body>
+</html>

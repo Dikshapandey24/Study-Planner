@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Timetable</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="timetable-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <p>My Study Space</p>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html" class="active">Study Timetable</a>
+                <a href="subjects.html">Study Manager</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html">Notes Manager</a>
+                <a href="progress.html">Progress Tracker</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="timetable-content">
+
+            <h1>Study Timetable</h1>
+
+            <p class="page-description">
+                Plan your daily and weekly study schedule.
+            </p>
+
+
+            <!-- Add Timetable Form -->
+
+            <div class="timetable-box">
+
+                <h2>Add Study Schedule</h2>
+
+                <form id="timetableForm">
+
+                    <label>Subject Name</label>
+
+                    <input type="text"
+                        id="subject"
+                        placeholder="Enter subject name"
+                        required>
+
+                    <label>Select Day</label>
+
+                    <select id="day" required>
+                        <option value="">Select Day</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+
+                    <label>Start Time</label>
+
+                    <input type="time"
+                        id="startTime"
+                        required>
+
+                    <label>End Time</label>
+
+                    <input type="time"
+                        id="endTime"
+                        required>
+
+                    <button type="submit">
+                        Add Schedule
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Daily / Weekly Timetable -->
+
+            <div class="timetable-box">
+
+                <h2>My Study Schedule</h2>
+
+                <div class="timetable-tabs">
+
+                    <button type="button"
+                        id="dailyBtn"
+                        class="tab-btn active">
+                        Daily Timetable
+                    </button>
+
+                    <button type="button"
+                        id="weeklyBtn"
+                        class="tab-btn">
+                        Weekly Timetable
+                    </button>
+
+                </div>
+
+
+                <div id="dailyView">
+
+                    <label>Select Day</label>
+
+                    <select id="filterDay">
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+
+                    <div id="dailySchedule" class="schedule-output"></div>
+
+                </div>
+
+
+                <div id="weeklyView" style="display:none;">
+
+                    <div id="weeklySchedule" class="schedule-output"></div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/timetable.js"></script>
+
+</body>
+</html>

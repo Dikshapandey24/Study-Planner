@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Reminders</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html">Notes</a>
+                <a href="progress.html">Progress</a>
+                <a href="reminders.html" class="active">Reminders</a>
+            </nav>
+        </aside>
+
+        <main class="reminder-content">
+
+            <h1>Reminders</h1>
+            <p>Never miss your study schedule or exam dates.</p>
+
+            <div class="reminder-box">
+
+                <h2>Add New Reminder</h2>
+
+                <form id="reminderForm">
+
+                    <label>Reminder Title</label>
+                    <input type="text" id="reminderTitle"
+                        placeholder="Enter reminder title" required>
+
+                    <label>Reminder Type</label>
+                    <select id="reminderType">
+                        <option value="Study">Study</option>
+                        <option value="Exam">Exam</option>
+                        <option value="Assignment">Assignment</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label>Date</label>
+                    <input type="date" id="reminderDate" required>
+
+                    <label>Time</label>
+                    <input type="time" id="reminderTime" required>
+
+                    <button type="submit">Add Reminder</button>
+
+                </form>
+
+                <button type="button" id="notificationButton">
+                    Enable Browser Notifications
+                </button>
+
+            </div>
+
+            <div class="reminder-box">
+
+                <h2>My Reminders</h2>
+                <div id="reminderList"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/reminders.js"></script>
+
+</body>
+</html>

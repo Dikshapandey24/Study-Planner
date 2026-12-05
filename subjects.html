@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Study Manager</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="subject-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <p>My Study Space</p>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Study Timetable</a>
+                <a href="subjects.html" class="active">Study Manager</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html">Exam Planner</a>
+                <a href="notes.html">Notes Manager</a>
+                <a href="progress.html">Progress Tracker</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="subject-content">
+
+            <h1>Study Manager</h1>
+
+            <p class="page-description">
+                Add and manage all your study subjects.
+            </p>
+
+
+            <!-- Add Subject Form -->
+
+            <div class="subject-box">
+
+                <h2>Add New Subject</h2>
+
+                <form id="subjectForm">
+
+                    <label>Subject Name</label>
+
+                    <input
+                        type="text"
+                        id="subjectName"
+                        placeholder="Enter subject name"
+                        required>
+
+                    <label>Subject Description</label>
+
+                    <textarea
+                        id="subjectDescription"
+                        placeholder="Enter subject description"
+                        rows="3"></textarea>
+
+                    <label>Choose Subject Color</label>
+
+                    <input
+                        type="color"
+                        id="subjectColor"
+                        value="#9875D4">
+
+                    <button type="submit">
+                        Add Subject
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Subject List -->
+
+            <div class="subject-box">
+
+                <h2>My Subjects</h2>
+
+                <p class="subject-count">
+                    Total Subjects: <span id="totalSubjects">0</span>
+                </p>
+
+                <div id="subjectList" class="subject-list">
+
+                    <!-- Subjects will appear here -->
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/subjects.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Exam Planner</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="timetable.html">Timetable</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html">Task Manager</a>
+                <a href="exams.html" class="active">Exam Planner</a>
+                <a href="notes.html">Notes</a>
+                <a href="progress.html">Progress</a>
+                <a href="reminders.html">Reminders</a>
+            </nav>
+        </aside>
+
+        <main class="exam-content">
+
+            <h1>Exam Planner</h1>
+            <p>Plan your exams and prepare on time.</p>
+
+            <div class="exam-box">
+
+                <h2>Add New Exam</h2>
+
+                <form id="examForm">
+
+                    <label>Exam Name</label>
+                    <input type="text" id="examName"
+                        placeholder="Enter exam name" required>
+
+                    <label>Subject</label>
+                    <select id="examSubject" required>
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <label>Exam Date</label>
+                    <input type="date" id="examDate" required>
+
+                    <label>Exam Time</label>
+                    <input type="time" id="examTime">
+
+                    <button type="submit">Add Exam</button>
+
+                </form>
+
+            </div>
+
+            <div class="exam-box">
+                <h2>Upcoming Exams</h2>
+                <div id="examList"></div>
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/exams.js"></script>
+
+</body>
+</html>
